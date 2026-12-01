@@ -334,7 +334,7 @@ h1 em{display:inline-block}
   <!-- Giriş: solda yuvarlak fotoğraf, sağda isim -->
   <header class="hero">
     <div class="avatar" id="avatar" role="img" aria-label="Muhammed Emin Coşkun'un fotoğrafı">
-      <svg class="ring" viewBox="0 0 300 300" aria-hidden="true"><defs><path id="circ" d="M150,150 m-132,0 a132,132 0 1,1 264,0 a132,132 0 1,1 -264,0"/></defs><text><textPath href="#circ">Game Designer · Oyun Tasarımcısı · Red Panda Entertainment · </textPath></text></svg>
+      <svg class="ring" lang="en" viewBox="0 0 300 300" aria-hidden="true"><defs><path id="circ" d="M150,150 m-132,0 a132,132 0 1,1 264,0 a132,132 0 1,1 -264,0"/></defs><text><textPath href="#circ">Game Designer · Oyun Tasarımcısı · Red Panda Entertainment · </textPath></text></svg>
       <img src="assets/emin.webp" alt="" width="864" height="1080">
       <span class="hi" aria-hidden="true" data-t="hi">Selam! 👋</span>
     </div>
@@ -358,7 +358,7 @@ h1 em{display:inline-block}
         <div><dt data-t="f.school">Okul</dt><dd data-t="f.school.v">KSÜ · Dijital Oyun Tasarımı</dd></div>
         <div><dt data-t="f.studio">Stüdyo</dt><dd data-t="f.studio.v">Red Panda Entertainment, kurucu</dd></div>
         <div><dt data-t="f.loc">Konum</dt><dd data-t="f.loc.v">İzmir · uzaktan çalışmaya açık</dd></div>
-        <div><dt data-t="f.now">Şu an</dt><dd data-t="f.now.v">Mortis Loop ve FIRUZE</dd></div>
+        <div><dt data-t="f.now">Şu an</dt><dd data-t="f.now.v">Broken Dice (Deep Jam '26)</dd></div>
       </dl>
       <div class="skills rv" lang="en"><span>Unity</span><span>C#</span><span>Blender</span><span>Aseprite</span><span>Photoshop</span><span>GameMaker</span><span>Machinations.io</span><span>Steamworks</span></div>
     </div>
@@ -446,12 +446,32 @@ h1 em{display:inline-block}
       links: [['Steam\'de oyna', 'https://store.steampowered.com/app/4651850/']]
     },
     {
-      id: 'firuze', title: 'FIRUZE: The Art of Clay', badge: 'Geliştiriliyor',
+      id: 'broken-dice', title: 'Broken Dice', badge: 'Geliştiriliyor · Deep Jam \'26',
+      summary: 'Oyuncunun tek silahının bumerang gibi geri dönen bir zar olduğu, karanlık fantastik bir izometrik aksiyon-roguelite. Deep Jam \'26 bootcamp projemiz.',
+      tags: ['Aksiyon-roguelite', 'İzometrik 3D', 'Unity 6 · C#', '2026'],
+      facts: [['Tür', 'İzometrik aksiyon-roguelite'], ['Yıl', '2026'], ['Ekip', '3 kişi'], ['Araçlar', 'Unity 6 (URP), C#, Git/GitHub']],
+      role: 'Mehmet Ali Gedik ve Ayşe Berra Yıldız ile üç kişilik bir ekibiz. Oyunun tüm kodunu ben yazıyorum: karakter kontrolü, zar dövüşü ve hasar formülü, düşman yapay zekâsı, prosedürel oda dizilimi ve arayüz. Fikrin eğlenceli olup olmadığını görmek için bir haftada oynanabilir bir prototip çıkardım.',
+      decisions: null,
+      gallery: [],
+      links: []
+    },
+    {
+      id: 'one-more-check', title: 'One More Check', badge: 'Game jam · itch.io\'da',
+      summary: '41 PlayLab Game Jam\'de "kontrol etmek" temasıyla 41 saatte yaptığımız birinci şahıs bulmaca oyunu. 60 saniyelik bir zaman döngüsünde evdeki tehlikeleri bul ve etkisiz hâle getir.',
+      tags: ['Bulmaca', 'Birinci şahıs', 'Game jam', 'Unity · C#', '2026'],
+      facts: [['Tür', 'Birinci şahıs bulmaca'], ['Yıl', '2026'], ['Ekip', '2 kişi'], ['Jam', '41 PlayLab Game Jam · 41 saat'], ['Araçlar', 'Unity, C#']],
+      role: 'Mehmet Ali Gedik ile iki kişilik bir ekiptik. Oyun tasarımı, kod, 3D modelleme ve animasyon bendeydi. Jamin temasını doğrudan ana mekaniğe çevirdik: oyuncu her sabah evi kontrol ediyor, 21 olası anomaliden hangilerinin geldiğini buluyor ve çoğu tek kullanımlık araçlarla onları etkisiz hâle getiriyor.',
+      decisions: null,
+      gallery: [],
+      links: [['itch.io\'da indir', 'https://gedikmemoli.itch.io/one-more-check']]
+    },
+    {
+      id: 'firuze', title: 'FIRUZE: The Art of Clay', badge: 'Demo itch.io\'da',
       summary: 'Birinci şahıs bir İznik çini atölyesi simülasyonu. Büyükannenin kapanmış atölyesini devral; şekillendir, boya, pişir ve sat.',
       tags: ['Atölye simülasyonu', 'Birinci şahıs', 'Unity · C#', '2026'],
       loop: 'assets/firuze/loop.mp4', poster: 'assets/firuze/dukkan.webp',
       trailer: 'assets/firuze/fragman.mp4', trailerPoster: 'assets/firuze/dukkan.webp',
-      facts: [['Tür', 'Atölye simülasyonu'], ['Yıl', '2026'], ['Araçlar', 'Unity, C#']],
+      facts: [['Tür', 'Atölye simülasyonu'], ['Yıl', '2026'], ['Ekip', '2 kişi'], ['Araçlar', 'Unity, C#']],
       role: null, decisions: null,
       gallery: [['assets/firuze/dukkan.webp', 'Dükkânın dışı'], ['assets/firuze/sekillendir.webp', 'Çarkta şekillendirme'], ['assets/firuze/tabak.webp', 'Boyanmış çini tabak'], ['assets/firuze/firin.webp', 'Fırında pişirme'], ['assets/firuze/vitrin.webp', 'Vitrin ve müşteri'], ['assets/firuze/defter.webp', 'Atölye defteri']],
       links: [['itch.io\'da indir', 'https://gedikmemoli.itch.io/firuze']]
@@ -478,7 +498,7 @@ h1 em{display:inline-block}
     'cta.games': 'My games', 'cta.contact': 'Get in touch',
     'about': 'I\'m a third-year Digital Game Design student at Kahramanmaraş Sütçü İmam University and I run my independent studio, Red Panda Entertainment. I love working on mechanics and game systems: I turn ideas into something playable fast and balance them with numbers. I released the Mortis Loop demo on Steam.',
     'f.school': 'School', 'f.school.v': 'KSÜ · Digital Game Design', 'f.studio': 'Studio', 'f.studio.v': 'Red Panda Entertainment, founder',
-    'f.loc': 'Location', 'f.loc.v': 'İzmir, Türkiye · open to remote', 'f.now': 'Now', 'f.now.v': 'Mortis Loop and FIRUZE',
+    'f.loc': 'Location', 'f.loc.v': 'İzmir, Türkiye · open to remote', 'f.now': 'Now', 'f.now.v': 'Broken Dice (Deep Jam \'26)',
     'h.feat': 'Featured project', 'h.others': 'Other games',
     'c.title': 'Let\'s make a game <em>together.</em>', 'top': 'Back to top ↑', 'c.text': 'Reach out for an internship, a junior role or a project.',
     'c.mail': 'Send a message', 'f.name': 'Your name', 'f.mail': 'Your email', 'f.msg': 'Your message', 'f.send': 'Send', 'c.copy': 'Copy address', 'c.copied': 'Copied ✓', 'close': 'Close',
@@ -512,11 +532,26 @@ h1 em{display:inline-block}
       gallery: ['Main menu', 'Village', 'Talking to the farmer', 'Kael\'s room'],
       links: ['Play on Steam']
     },
+    'broken-dice': {
+      badge: 'In development · Deep Jam \'26',
+      summary: 'A dark-fantasy isometric action-roguelite where your only weapon is a die that returns like a boomerang. Our Deep Jam \'26 bootcamp project.',
+      tags: ['Action-roguelite', 'Isometric 3D', 'Unity 6 · C#', '2026'],
+      facts: [['Genre', 'Isometric action-roguelite'], ['Year', '2026'], ['Team', '3 people'], ['Tools', 'Unity 6 (URP), C#, Git/GitHub']],
+      role: 'We are a three-person team with Mehmet Ali Gedik and Ayşe Berra Yıldız. I write all of the game\'s code: character controller, dice combat and damage formula, enemy AI, procedural room generation and UI. I built a playable prototype in one week to test whether the idea was fun.'
+    },
+    'one-more-check': {
+      badge: 'Game jam · on itch.io',
+      summary: 'A first-person puzzle game we made in 41 hours at 41 PlayLab Game Jam around the theme "checking". Find and neutralise the hazards in your home within a 60-second time loop.',
+      tags: ['Puzzle', 'First person', 'Game jam', 'Unity · C#', '2026'],
+      facts: [['Genre', 'First-person puzzle'], ['Year', '2026'], ['Team', '2 people'], ['Jam', '41 PlayLab Game Jam · 41 hours'], ['Tools', 'Unity, C#']],
+      role: 'We were a two-person team with Mehmet Ali Gedik. I handled game design, programming, 3D modelling and animation. We turned the jam theme straight into the core mechanic: every morning the player checks the house, works out which of 21 possible anomalies have appeared, and neutralises them with mostly single-use tools.',
+      links: ['Download on itch.io']
+    },
     'firuze': {
-      badge: 'In development',
+      badge: 'Demo on itch.io',
       summary: 'A first-person İznik tile workshop simulation. Take over your grandmother\'s closed workshop; shape, paint, fire and sell.',
       tags: ['Workshop sim', 'First person', 'Unity · C#', '2026'],
-      facts: [['Genre', 'Workshop simulation'], ['Year', '2026'], ['Tools', 'Unity, C#']],
+      facts: [['Genre', 'Workshop simulation'], ['Year', '2026'], ['Team', '2 people'], ['Tools', 'Unity, C#']],
       links: ['Download on itch.io'],
       gallery: ['Shop exterior', 'Shaping on the wheel', 'Painted tile plate', 'Firing in the kiln', 'Display case and customer', 'Workshop notebook']
     },
