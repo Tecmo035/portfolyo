@@ -265,7 +265,14 @@ dialog.lb::backdrop{background:transparent;backdrop-filter:none;animation:none}
   .dec-in{padding:0 16px 16px}
   .gallery{grid-template-columns:1fr}
   .grid{grid-template-columns:1fr}
+  /* Telefon düzeltmeleri */
+  h1{font-size:clamp(38px,11vw,46px)}
+  .mail-big{font-size:clamp(16px,5.2vw,22px);word-break:normal;overflow-wrap:anywhere}
+  .skills span + span::before{margin:0 7px}
+  footer{flex-direction:column;align-items:flex-start;gap:10px}
 }
+/* Dokunmatik ekranda "üstüne gel" ipucu anlamsız: gizle */
+@media (hover:none){.mini-hint.hv{display:none}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 
 /* ===== Ek animasyonlar ===== */
@@ -277,6 +284,7 @@ dialog.lb::backdrop{background:transparent;backdrop-filter:none;animation:none}
 h1 .ch{display:inline-block;opacity:0;transform:translateY(.5em) rotate(6deg);animation:chIn .7s cubic-bezier(.2,.8,.2,1) forwards}
 @keyframes chIn{to{opacity:1;transform:none}}
 h1 em{display:inline-block}
+h1 .w{display:inline-block;white-space:nowrap}
 /* Bölüm numarası: çizgi uzar */
 .sec-label span{position:relative}
 .sec-label span::after{content:"";position:absolute;left:0;bottom:-6px;height:2px;width:48px;background:var(--acc);transform:scaleX(0);transform-origin:left;transition:transform .8s .2s cubic-bezier(.6,0,.2,1)}
@@ -579,7 +587,7 @@ h1 em{display:inline-block}
   $('#others').innerHTML = OTHERS.map(function (g, i) {
     // Döngü videosu varsa kapak + video; yalnızca kapak görseli varsa sadece görsel; hiçbiri yoksa "yakında"
     var media = g.loop
-      ? '<img src="' + g.poster + '" alt="" loading="lazy"><video muted loop playsinline preload="none" data-src="' + g.loop + '"></video><span class="mini-hint">' + T('hover') + '</span>'
+      ? '<img src="' + g.poster + '" alt="" loading="lazy"><video muted loop playsinline preload="none" data-src="' + g.loop + '"></video><span class="mini-hint hv">' + T('hover') + '</span>'
       : g.poster
         ? '<img src="' + g.poster + '" alt="" loading="lazy">'
         : '<span class="soon"></span><span class="mini-hint">' + T('soon') + '</span>';
@@ -744,11 +752,17 @@ h1 em{display:inline-block}
   (function split(node) {
     [].slice.call(node.childNodes).forEach(function (n) {
       if (n.nodeType === 3) {
+        // Harfler kelime kelime gruplanır: dar ekranda satır kelimenin ortasından kırılmasın
         var f = document.createDocumentFragment();
-        n.textContent.split('').forEach(function (c) {
-          if (c === ' ') { f.appendChild(document.createTextNode(' ')); return; }
-          var sp = document.createElement('span'); sp.className = 'ch'; sp.textContent = c;
-          sp.style.animationDelay = (0.25 + d++ * 0.035) + 's'; f.appendChild(sp);
+        n.textContent.split(/(\s+)/).forEach(function (w) {
+          if (!w) return;
+          if (/^\s+$/.test(w)) { f.appendChild(document.createTextNode(' ')); return; }
+          var word = document.createElement('span'); word.className = 'w';
+          w.split('').forEach(function (c) {
+            var sp = document.createElement('span'); sp.className = 'ch'; sp.textContent = c;
+            sp.style.animationDelay = (0.25 + d++ * 0.035) + 's'; word.appendChild(sp);
+          });
+          f.appendChild(word);
         });
         n.replaceWith(f);
       } else split(n);
